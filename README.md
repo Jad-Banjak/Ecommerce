@@ -380,4 +380,4 @@ Educational and portfolio use. Third-party assets (Bootstrap, SB Admin, Font Awe
 | **GitHub** | [github.com/Jad-Banjak](https://github.com/Jad-Banjak) |
 | **LinkedIn** | [linkedin.com/in/jadbanjak](https://www.linkedin.com/in/jadbanjak/) |
 
-When publishing, create the repository as **`Jad-Banjak/Ecommerce`** (or update the clone URL above to match your repo name).
+
