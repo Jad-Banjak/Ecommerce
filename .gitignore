@@ -1,0 +1,59 @@
+# --- Local configuration (never commit credentials) ---
+config/config.php
+config/db.config.php
+
+# --- Uploaded media (runtime data) ---
+Admin/assets/img/*
+!Admin/assets/img/.gitkeep
+
+# --- Database backups & dumps (keep project SQL scripts) ---
+database/backups/
+database/*.backup.sql
+database/*_backup.sql
+*.sql.bak
+*.sql.gz
+dump*.sql
+
+# --- PHP / Composer ---
+vendor/
+composer.phar
+composer.lock
+
+# --- Environment files ---
+.env
+.env.local
+.env.*.local
+
+# --- Logs & temporary files ---
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+php_errors.log
+
+# --- IDE & editor ---
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.project
+.settings/
+nbproject/
+
+# --- OS-generated ---
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Node (if added later) ---
+node_modules/
+package-lock.json
